@@ -1,6 +1,6 @@
 # DTP coverage and zero-dose children in Nigeria
 
-A worked example for [Fieldwork](https://github.com/digital-twin-ph/fieldwork): five questions about 774 Local
+A worked example for [Fieldwork](https://github.com/fieldwork-app/fieldwork): five questions about 774 Local
 Government Areas (LGAs), built from an empty canvas.
 
 **These are modelled estimates**, not administrative counts or vaccination records. They are for
